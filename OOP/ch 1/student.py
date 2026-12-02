@@ -1,9 +1,10 @@
 class Student:
     name = "Sultan"
 
-    def __init__(self, name):
-        self.name = name
-        print(self)
+    #we can change the name of the student object by using the constructor
+    def __init__(check, name):
+        check.name = name
+        print(check)
         print("Student object created")
 
 s1 = Student("Alice")
