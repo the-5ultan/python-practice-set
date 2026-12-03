@@ -7,6 +7,6 @@ class Student:
         print(check)
         print("Student object created")
 
-s1 = Student("Alice")
+s1 = Student("Alice")#setting an attribute of the object using the constructor
 print(s1)
 print(s1.name)
