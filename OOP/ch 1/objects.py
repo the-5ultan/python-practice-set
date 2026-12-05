@@ -8,5 +8,5 @@ class Student:
 
 Student1 = Student("Alice")
 Student1.introduce()
-Student2 = Student("Bob")
-Student2.introduce()
+Student2 = Student("Bob")# constructor method that takes self as the first parameter
+Student2.introduce()# a normal method that takes self as the first parameter
