@@ -1,0 +1,33 @@
+accNo = 100
+class Bank:
+
+    def __init__(self):
+        self.accNo = accNo
+        accNo += 1
+        self.balance = 0
+
+    def deposit(self, amount):
+        if(amount <= 0):
+            print("Deposit amount must be positive.")
+            return False
+        self.balance += amount
+        print(f"Deposited {amount}. New balance is {self.balance}.")
+        return True
+
+    def withdraw(self, amount):
+        if(amount <= 0):
+            print("Withdrawal amount must be positive.")
+            return False
+        if amount > self.balance:
+            print(f"Insufficient funds. Current balance is {self.balance}.")
+            return False
+        else:
+            self.balance -= amount
+            print(f"Withdrew {amount}. New balance is {self.balance}.")
+            return True
+
+while(True):
+    print("1: To create account ")
+    print("2: Sign in")
+    print("3: Exit")
+    num = int(input("Choose Above Option :"))
