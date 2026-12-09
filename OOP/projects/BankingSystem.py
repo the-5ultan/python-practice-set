@@ -36,8 +36,13 @@ while True:
     num = int(input("Choose Above Option : "))
 
     if num == 1:
-        pass
+        account = Bank()
+        print(f"Account created successfully. Your account number is {account.accNo}.")
     elif num == 2:
-        pass
+        acc_no = int(input("Enter your account number: "))
+        # Here you would typically check if the account exists and authenticate the user
+        # For simplicity, we'll assume the account exists
+        account = Bank()
+        print(f"Signed in to account {account.accNo}.")
     elif num == 3:
         break
