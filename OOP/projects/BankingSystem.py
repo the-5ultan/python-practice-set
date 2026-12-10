@@ -43,6 +43,22 @@ while True:
         # Here you would typically check if the account exists and authenticate the user
         # For simplicity, we'll assume the account exists
         account = Bank()
-        print(f"Signed in to account {account.accNo}.")
+        while True:
+            print("1: Deposit")
+            print("2: Withdraw")
+            print("3: Check Balance")
+            print("4: Sign Out")
+            choice = int(input("Choose an option: "))
+            if choice == 1:
+                amount = float(input("Enter deposit amount: "))
+                account.deposit(amount)
+            elif choice == 2:
+                amount = float(input("Enter withdrawal amount: "))
+                account.withdraw(amount)
+            elif choice == 3:
+                print(f"Current balance is {account.balance}.")
+            elif choice == 4:
+                print(f"Signed out from account {account.accNo}.")
+                break
     elif num == 3:
         break
