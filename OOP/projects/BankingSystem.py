@@ -21,7 +21,7 @@ class Bank:
         if amount <= 0:
             print("Withdrawal amount must be positive.")
             return False
-        if amount > self.balance:
+        if amount > self.balance:#Make sure the user has enough balance to withdraw
             print(f"Insufficient funds. Current balance is {self.balance}.")
             return False
         self.balance -= amount
