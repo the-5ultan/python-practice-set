@@ -1,7 +1,7 @@
 accNo = 100
 
 
-class Bank:
+class Bank:#This is the class where the core logic is decided for the banking system. It contains methods for depositing, withdrawing, and checking balance.
 
     def __init__(self):
         global accNo
