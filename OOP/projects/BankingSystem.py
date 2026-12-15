@@ -5,27 +5,27 @@ class Bank:#This is the class where the core logic is decided for the banking sy
 
     def __init__(self):
         global accNo
-        self.accNo = accNo
+        self.__accNo = accNo
         accNo += 1
-        self.balance = 0
+        self.__balance = 0
 
     def deposit(self, amount):
         if amount <= 0:
             print("Deposit amount must be positive.")
             return False
-        self.balance += amount
-        print(f"Deposited {amount}. New balance is {self.balance}.")
+        self.__balance += amount
+        print(f"Deposited {amount}. New balance is {self.__balance}.")
         return True
 
     def withdraw(self, amount):
         if amount <= 0:
             print("Withdrawal amount must be positive.")
             return False
-        if amount > self.balance:#Make sure the user has enough balance to withdraw
-            print(f"Insufficient funds. Current balance is {self.balance}.")
+        if amount > self.__balance:#Make sure the user has enough balance to withdraw
+            print(f"Insufficient funds. Current balance is {self.__balance}.")
             return False
-        self.balance -= amount
-        print(f"Withdrew {amount}. New balance is {self.balance}.")
+        self.__balance -= amount
+        print(f"Withdrew {amount}. New balance is {self.__balance}.")
         return True
 
 
@@ -37,7 +37,7 @@ while True:
 
     if num == 1:
         account = Bank()
-        print(f"Account created successfully. Your account number is {account.accNo}.")
+        print(f"Account created successfully. Your account number is {account._Bank__accNo}.")
     elif num == 2:
         acc_no = int(input("Enter your account number: "))
         # Here you would typically check if the account exists and authenticate the user
@@ -56,9 +56,9 @@ while True:
                 amount = float(input("Enter withdrawal amount: "))
                 account.withdraw(amount)
             elif choice == 3:
-                print(f"Current balance is {account.balance}.")
+                print(f"Current balance is {account._Bank__balance}.")
             elif choice == 4:
-                print(f"Signed out from account {account.accNo}.")
+                print(f"Signed out from account {account._Bank__accNo}.")
                 break
     elif num == 3:
         break
