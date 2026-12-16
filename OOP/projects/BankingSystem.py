@@ -58,7 +58,7 @@ while True:
             elif choice == 3:
                 print(f"Current balance is {account._Bank__balance}.")
             elif choice == 4:
-                print(f"Signed out from account {account._Bank__accNo}.")
+                print(f"Signed out from account {account._Bank__accNo}.")#this is how we can access private variables
                 break
     elif num == 3:
         break
